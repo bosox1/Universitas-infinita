@@ -7,6 +7,11 @@ import { viteSingleFile } from 'vite-plugin-singlefile'
 function seoFiles(siteUrl) {
   return {
     name: 'seo-files',
+    // Підставляє адресу в index.html навіть без файлу .env
+    transformIndexHtml: {
+      order: 'pre',
+      handler: (html) => html.replaceAll('%VITE_SITE_URL%', siteUrl),
+    },
     generateBundle() {
       const today = new Date().toISOString().slice(0, 10)
       this.emitFile({
