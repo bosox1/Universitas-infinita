@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --color-parchment: #f6efe0;
+  --color-cream: #fbf7ee;
+  --color-burgundy: #7a0f1d;
+  --color-burgundy-dark: #4a0811;
+  --color-gold: #c9a227;
+  --color-gold-light: #ecd48a;
+  --color-gold-dark: #8a6a12;
+  --color-ink: #2a1a14;
+  --font-display: "Playfair Display SC", Georgia, serif;
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+}
+
+html { scroll-behavior: smooth; }
+body {
+  background: var(--color-parchment);
+  color: var(--color-ink);
+  font-family: var(--font-serif);
+  -webkit-font-smoothing: antialiased;
+}
+::selection { background: var(--color-burgundy); color: var(--color-gold-light); }
+
+/* Золотий текст із повільним відблиском */
+.gold-text {
+  background: linear-gradient(100deg, #8a6a12 0%, #c9a227 22%, #f3e2a4 38%, #c9a227 52%, #8a6a12 70%, #c9a227 100%);
+  background-size: 250% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: shimmer 7s linear infinite;
+}
+@keyframes shimmer { to { background-position: -250% 0; } }
+
+/* Безкінечна стрічка цитат */
+.marquee { animation: marquee 60s linear infinite; }
+@keyframes marquee { to { transform: translateX(-50%); } }
+
+/* Легке «дихання» гербу */
+.float-slow { animation: float 9s ease-in-out infinite; }
+@keyframes float { 50% { transform: translateY(-14px) rotate(0.4deg); } }
+
+/* Орнаментальний роздільник */
+.ornament { display: flex; align-items: center; gap: 1rem; color: var(--color-gold); }
+.ornament::before, .ornament::after {
+  content: ""; height: 1px; flex: 1;
+  background: linear-gradient(90deg, transparent, currentColor, transparent);
+}
+
+/* Паперова текстура */
+.paper {
+  background-image:
+    radial-gradient(ellipse at top, rgba(255,255,255,.7), transparent 60%),
+    radial-gradient(ellipse at bottom, rgba(201,162,39,.08), transparent 60%);
+}
+
+.drop-cap::first-letter {
+  float: left; font-family: var(--font-display); font-size: 4.6rem; line-height: .82;
+  padding: .35rem .6rem 0 0; color: var(--color-burgundy);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gold-text, .marquee, .float-slow { animation: none; }
+  html { scroll-behavior: auto; }
+}
