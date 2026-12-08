@@ -1,14 +1,84 @@
 <!doctype html>
-<html lang="uk">
+<html lang="uk" prefix="og: https://ogp.me/ns#">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Universitas Infinita — інституційне втілення безперервного становлення. Semper ultra, nusquam." />
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%237a0f1d'/%3E%3Ctext x='50' y='68' font-size='62' text-anchor='middle' fill='%23e8cf7a' font-family='serif'%3E%E2%88%9E%3C/text%3E%3C/svg%3E" />
-    <title>Universitas Infinita — Semper ultra, nusquam</title>
+
+    <!-- Основне -->
+    <title>Universitas Infinita — Semper ultra, nusquam | Завжди далі. Нікуди.</title>
+    <meta name="description" content="Universitas Infinita — інституційне втілення безперервного становлення. Програмна декларація, стратегічний цикл, віхи становлення та вступ, що триває завжди далі." />
+    <meta name="keywords" content="Universitas Infinita, університет, становлення, стратегія розвитку, Semper ultra nusquam, програмна декларація" />
+    <meta name="author" content="Universitas Infinita" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="%VITE_SITE_URL%/" />
+    <meta name="theme-color" content="#7a0f1d" />
+    <meta name="color-scheme" content="light" />
+
+    <!-- Іконки -->
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%237a0f1d'/%3E%3Ctext x='50' y='68' font-size='62' text-anchor='middle' fill='%23e8cf7a' font-family='serif'%3E%E2%88%9E%3C/text%3E%3C/svg%3E" type="image/svg+xml" />
+    <link rel="icon" href="/favicon-48.png" sizes="48x48" type="image/png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <!-- Open Graph (Facebook, Telegram, Viber, LinkedIn) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Universitas Infinita" />
+    <meta property="og:locale" content="uk_UA" />
+    <meta property="og:url" content="%VITE_SITE_URL%/" />
+    <meta property="og:title" content="Universitas Infinita — Semper ultra, nusquam" />
+    <meta property="og:description" content="Університет як інституційне втілення безперервного становлення. Завжди далі. Нікуди." />
+    <meta property="og:image" content="%VITE_SITE_URL%/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Герб Universitas Infinita з девізом Semper ultra, nusquam" />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Universitas Infinita — Semper ultra, nusquam" />
+    <meta name="twitter:description" content="Університет як інституційне втілення безперервного становлення. Завжди далі. Нікуди." />
+    <meta name="twitter:image" content="%VITE_SITE_URL%/og-image.jpg" />
+    <meta name="twitter:image:alt" content="Герб Universitas Infinita" />
+
+    <!-- Структуровані дані -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "CollegeOrUniversity",
+            "@id": "%VITE_SITE_URL%/#org",
+            "name": "Universitas Infinita",
+            "alternateName": "Університет нескінченного становлення",
+            "slogan": "Semper ultra, nusquam",
+            "description": "Інституційне втілення безперервного становлення.",
+            "url": "%VITE_SITE_URL%/",
+            "logo": "%VITE_SITE_URL%/icon-512.png",
+            "image": "%VITE_SITE_URL%/og-image.jpg"
+          },
+          {
+            "@type": "WebSite",
+            "@id": "%VITE_SITE_URL%/#website",
+            "url": "%VITE_SITE_URL%/",
+            "name": "Universitas Infinita",
+            "inLanguage": "uk",
+            "publisher": { "@id": "%VITE_SITE_URL%/#org" }
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <!-- Статичний вміст для пошукових систем і без JavaScript; React замінить його після завантаження -->
+      <main style="max-width:720px;margin:4rem auto;padding:0 1.5rem;font-family:Georgia,serif;color:#2a1a14">
+        <h1>Universitas Infinita</h1>
+        <p><em>Semper ultra, nusquam</em> — Завжди далі. Нікуди.</p>
+        <h2>Програмна декларація університету</h2>
+        <p>Університет усвідомлює себе як інституційне втілення безперервного становлення, у якому кожне досягнення є передумовою наступного досягнення, а кожна реалізована перспектива відкриває перспективу подальшої реалізації перспектив.</p>
+        <p>Стратегічною метою університету є формування умов для досягнення стратегічних цілей шляхом систематичного оновлення стратегій їх досягнення.</p>
+        <p>Ми є рухом, що обґрунтовує себе рухом. Ми є розвитком, що підтверджує себе необхідністю подальшого розвитку. Ми є майбутнім, яке повсякчас залишається майбутнім.</p>
+      </main>
+    </div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

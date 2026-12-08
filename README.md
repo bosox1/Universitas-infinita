@@ -11,6 +11,12 @@ npm run build          # звичайна збірка в dist/
 npm run build:single   # один самодостатній index.html у dist-single/
 ```
 
+## SEO
+
+- Адреса сайту задається в `.env` (`VITE_SITE_URL`): з неї будуються canonical, Open Graph, Twitter-картки, JSON-LD, `robots.txt` і `sitemap.xml`
+- Картинка для соцмереж: `public/og-image.jpg` (1200×630), іконки й маніфест лежать у `public/`
+- `netlify.toml` вже містить команду збірки та папку `dist`
+
 ## Структура
 
 - `src/components/InfinityScene.jsx` — 3D-символ нескінченності (three.js), частинки й реакція на рух миші
